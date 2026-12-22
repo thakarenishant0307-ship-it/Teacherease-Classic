@@ -1,0 +1,179 @@
+Unit,Marks,Difficulty,CO,Bloom Level,Question Text
+2,1,easy,4,1,"What is a function in C?
+(a) A collection of variables  (b) A block of code designed to perform a specific task  (c) A type of operator  (d) A storage location"
+2,1,easy,4,1,"What is the primary purpose of using functions in C?
+(a) To increase program complexity  (b) To eliminate variables  (c) To improve code reusability and modularity  (d) To increase program execution time"
+2,1,medium,4,2,"Which of the following is NOT an advantage of using functions?
+(a) Code reusability  (b) Easy debugging  (c) Reduced code duplication  (d) Increased code repetition"
+2,1,easy,4,1,"Which function is automatically called when a C program starts execution?
+(a) printf()  (b) main()  (c) scanf()  (d) start()"
+2,1,easy,4,1,"Breaking a large program into smaller functions is known as:
+(a) Compilation  (b) Modular programming  (c) Linking  (d) Debugging"
+2,1,medium,4,2,"Which statement about functions is TRUE?
+(a) A function can perform only mathematical operations.  (b) A function can be called multiple times.  (c) A function cannot accept arguments.  (d) Every function must return an integer."
+2,1,easy,4,1,"What are library functions in C?
+(a) Functions created by programmers only  (b) Predefined functions available in standard libraries  (c) Functions that cannot be called  (d) Functions used only in main()"
+2,1,easy,4,1,"Which header file is required for printf() and scanf()?
+(a) string.h  (b) math.h  (c) stdio.h  (d) stdlib.h"
+2,1,easy,4,1,"Which of the following is a library function?
+(a) calculate()  (b) display()  (c) strlen()  (d) student()"
+2,1,easy,4,1,"Which header file contains mathematical functions such as sqrt() and pow()?
+(a) stdio.h  (b) math.h  (c) string.h  (d) conio.h"
+2,1,easy,4,1,"Which function calculates the square root of a number?
+(a) pow()  (b) sqrt()  (c) root()  (d) square()"
+2,1,easy,4,1,"Which function calculates the power of a number?
+(a) power()  (b) sqrt()  (c) pow()  (d) exp10()"
+2,1,easy,4,1,"Which header file is required for string handling functions?
+(a) stdio.h  (b) math.h  (c) string.h  (d) conio.h"
+2,1,easy,4,1,"Which function finds the length of a string?
+(a) strcpy()  (b) strlen()  (c) strcat()  (d) strcmp()"
+2,1,medium,4,2,"What does strlen() return?
+(a) Total memory allocated to a string  (b) Number of characters including the null character  (c) Number of characters excluding the null character  (d) Size of the character data type"
+2,1,easy,4,1,"Which function copies one string into another?
+(a) strcat()  (b) strcmp()  (c) strcpy()  (d) strlen()"
+2,1,easy,4,1,"Which function concatenates two strings?
+(a) strcpy()  (b) strcat()  (c) strcmp()  (d) strlen()"
+2,1,easy,4,1,"What is the purpose of strcmp()?
+(a) To copy two strings  (b) To join two strings  (c) To compare two strings  (d) To find the length of a string"
+2,1,medium,4,3,"What will strcmp(""ABC"", ""ABC"") return?
+(a) 1  (b) -1  (c) 0  (d) 3"
+2,1,easy,4,1,"Which symbol represents the null character in C?
+(a) '\n'  (b) '\0'  (c) '\t'  (d) '0'"
+2,1,easy,4,1,"What are user-defined functions?
+(a) Functions provided by the C compiler  (b) Functions created by the programmer  (c) Functions available only in math.h  (d) Functions that cannot return values"
+2,1,medium,4,2,"Which is a valid user-defined function name?
+(a) 2sum()  (b) calculate_sum()  (c) int()  (d) float()"
+2,1,easy,4,1,"Which statement declares a function before its use?
+(a) Function call  (b) Function definition  (c) Function prototype  (d) Return statement"
+2,1,easy,4,1,"What is a function prototype?
+(a) A statement that calls a function  (b) A declaration specifying the function name, return type and parameters  (c) A statement that terminates the program  (d) A loop inside a function"
+2,1,medium,4,2,"Which is the correct function declaration?
+(a) int add(int, int);  (b) add(int, int)  (c) int add(int, int)  (d) function add(int, int);"
+2,1,medium,4,2,"What is the purpose of the return statement?
+(a) To declare a variable  (b) To call another function  (c) To send a value back to the calling function and terminate the current function  (d) To repeat a function"
+2,1,easy,4,1,"Which function does not return a value?
+(a) int sum()  (b) float average()  (c) void display()  (d) char grade()"
+2,1,easy,4,1,"What is the correct way to call a function named display?
+(a) void display;  (b) display();  (c) call display;  (d) function display();"
+2,1,easy,4,1,"How many commonly taught categories of user-defined functions are there based on arguments and return values?
+(a) Two  (b) Three  (c) Four  (d) Five"
+2,1,easy,4,1,"Which type of function neither accepts arguments nor returns a value?
+(a) Function with arguments and return value  (b) Function without arguments and without return value  (c) Function with arguments and without return value  (d) Function without arguments and with return value"
+2,1,medium,4,2,"Which function accepts arguments but does not return a value?
+(a) void display(int a)  (b) int display()  (c) int display(int a)  (d) void display()"
+2,1,medium,4,2,"Which function does not accept arguments but returns a value?
+(a) void sum(int a)  (b) int sum()  (c) void sum()  (d) int sum(int a)"
+2,1,medium,4,2,"Identify the type of function: int add(int a, int b);
+(a) No arguments and no return value  (b) Arguments and no return value  (c) No arguments and return value  (d) Arguments and return value"
+2,1,easy,4,1,"Fill in the blank: A function ________ provides the actual statements that perform the required task.
+(a) Declaration  (b) Definition  (c) Calling  (d) Prototype"
+2,1,easy,4,1,"Fill in the blank: The statement used to execute a function is known as a function ________.
+(a) Definition  (b) Declaration  (c) Call  (d) Prototype"
+2,1,medium,4,2,"True or False: A function can be defined before or after main(), provided it is declared before it is called."
+2,1,easy,4,1,True or False: A function can be called multiple times within the same program.
+2,1,easy,4,1,True or False: Every user-defined function must return a value.
+2,1,easy,4,1,True or False: Actual arguments are the values or variables supplied during a function call.
+2,1,easy,4,1,"What is the scope of a variable?
+(a) The memory occupied by a variable  (b) The region of a program where a variable can be accessed  (c) The data type of a variable  (d) The value stored in a variable"
+2,1,easy,4,1,"A variable declared inside a function or block is generally known as:
+(a) Global variable  (b) Local variable  (c) Static global variable  (d) External variable"
+2,1,easy,4,1,"A variable declared outside all functions is known as:
+(a) Local variable  (b) Global variable  (c) Automatic variable  (d) Register variable"
+2,1,medium,4,2,"Which variable can generally be accessed by multiple functions in the same source file, subject to its visibility?
+(a) Local variable  (b) Global variable  (c) Loop variable  (d) Function parameter"
+2,1,easy,4,1,"What is the default storage class of a local variable declared inside a function without a storage class specifier?
+(a) static  (b) extern  (c) auto  (d) register"
+2,1,medium,4,2,"What is the lifetime of a static local variable?
+(a) Only during one function call  (b) Throughout the execution of the program  (c) Only inside a loop  (d) Until the next function call"
+2,1,easy,4,1,"The ________ header file is used for string handling functions.
+(a) stdio.h  (b) string.h  (c) math.h  (d) stdlib.h"
+2,1,easy,4,1,"The ________ function is used to calculate the absolute value of an integer.
+(a) abs()  (b) sqrt()  (c) strlen()  (d) strcat()"
+2,1,easy,4,1,"The ________ keyword indicates that a function does not return any value.
+(a) int  (b) return  (c) void  (d) float"
+2,1,medium,4,4,"Identify the issue in the following code:
+#include <stdio.h>int main(){    display();    return 0;}void display(){    printf(""Hello"");}
+(a) printf() cannot be used inside a function.  (b) The function needs a declaration before its call, or its definition must appear before the call.  (c) main() cannot call another function.  (d) void functions cannot contain statements."
+2,1,medium,4,4,"Which is the correct function definition for adding two integers and returning their sum?
+int add(int a, int b){    return a + b;}
+(a) void add(int a, int b) { return a + b; }  (b) int add(int a, int b) { return a + b; }  (c) add(int a, int b) { printf(""%d"", a+b); }  (d) int add() { return a+b; }"
+2,1,medium,4,4,"Find the error in the following code:
+#include <stdio.h>int square(int n);int main(){    int result;    result = square(5);    printf(""%d"", result);    return 0;}int square(int n){    n * n;}
+(a) The function prototype is incorrect.  (b) The function call is incorrect.  (c) The function does not return the calculated value.  (d) printf() is not allowed in main()."
+2,1,medium,4,4,"Which statement correctly fixes the following code:
+#include <stdio.h>int main(){    int a = 10;    display(a);    return 0;}void display(int x){    printf(""%d"", x);}
+(a) Change display(a) to display().  (b) Declare void display(int); before main().  (c) Change int x to float x.  (d) Remove the main() function."
+2,1,medium,4,3,"Which statement correctly copies string s1 into s2?
+(a) s2 = s1;  (b) strcpy(s2, s1);  (c) strcat(s2, s1);  (d) strcmp(s2, s1);"
+2,1,medium,4,4,"Find the error in the following code:
+#include <stdio.h>int main(){    int x = 10;    {        int y = 20;    }    printf(""%d"", y);    return 0;}
+(a) x is not initialized.  (b) y is declared inside an inner block and is not accessible outside it.  (c) printf() cannot print integers.  (d) The return statement is incorrect."
+2,1,medium,4,3,"What will be the output of the following program?
+#include <stdio.h>int add(int a, int b){    return a + b;}int main(){    printf(""%d"", add(5, 7));    return 0;}
+(a) 5  (b) 7  (c) 12  (d) 57"
+2,1,medium,4,3,"What will be the output of the following program?
+#include <stdio.h>void display(){    printf(""C Programming"");}int main(){    display();    return 0;}
+(a) display()  (b) C Programming  (c) Error  (d) No output"
+2,1,hard,4,3,"What will be the output of the following program?
+#include <stdio.h>int main(){    int x = 10;    {        int x = 20;        printf(""%d "", x);    }    printf(""%d"", x);    return 0;}
+(a) 10 10  (b) 20 20  (c) 20 10  (d) 10 20"
+2,1,hard,4,3,"What will be the output of the following program?
+#include <stdio.h>int main(){    static int count = 0;    count++;    printf(""%d "", count);    count++;    printf(""%d"", count);    return 0;}
+(a) 0 1  (b) 1 2  (c) 1 1  (d) 2 2"
+2,1,medium,4,3,"What will be the output of the following program?
+#include <stdio.h>#include <string.h>int main(){    char str[] = ""FUNCTION"";    printf(""%d"", (int)strlen(str));    return 0;}
+(a) 7  (b) 8  (c) 9  (d) 10"
+2,1,medium,4,3,"What will be the output of the following program?
+#include <stdio.h>#include <math.h>int main(){    printf(""%.0f"", sqrt(81));    return 0;}
+(a) 8  (b) 9  (c) 81  (d) 18"
+2,4,easy,4,2,Define a function in C. Explain any four advantages of using functions in a program.
+2,4,easy,4,2,"What are library functions? Explain the purpose of any four commonly used library functions in C, mentioning their respective header files."
+2,4,easy,4,2,"What are string handling functions? Explain the use and syntax of strlen(), strcpy(), strcat() and strcmp() with suitable examples."
+2,4,easy,4,2,Explain any four mathematical functions available in C. Mention the header file required to use these functions and give suitable examples.
+2,4,easy,4,2,"What are user-defined functions? Explain the three main parts of a user-defined function: function declaration, function definition and function call."
+2,4,medium,4,2,Explain the four categories of user-defined functions based on arguments and return values. Give one suitable function prototype for each category.
+2,4,easy,4,2,What is a function prototype? Explain its purpose. Write the general syntax of a function prototype and illustrate it with an example.
+2,4,medium,4,4,Differentiate between actual arguments and formal arguments. Explain how arguments are passed to a function in C with a suitable example.
+2,4,medium,4,4,Explain the scope of a variable in C. Differentiate between local variables and global variables with suitable examples.
+2,4,medium,4,4,What is a static local variable? Explain its scope and lifetime. How does it differ from an ordinary local variable?
+2,4,medium,4,4,Differentiate between library functions and user-defined functions. Give at least two examples of each.
+2,4,medium,4,4,Explain the role of the return statement in a function. Differentiate between a void function and a value-returning function with examples.
+2,4,hard,4,5,Why is the main() function important in C? Explain how functions are called and how control is transferred between the calling function and the called function.
+2,4,medium,4,2,"Explain the concept of modular programming. How do functions help in code reusability, testing, debugging and maintenance?"
+2,4,medium,4,3,Define an algorithm. List the characteristics of a good algorithm. Write an algorithm to find the largest of two numbers.
+2,4,easy,4,3,Write a C program to add two numbers using a user-defined function that accepts two arguments and returns their sum.
+2,4,easy,4,3,Write a C program to find the square of a number using a function that accepts an integer argument and returns the result.
+2,4,easy,4,3,Write a C program to check whether a number is even or odd using a user-defined function.
+2,4,easy,4,3,Write a C program to find the largest of two numbers using a function with arguments and a return value.
+2,4,medium,4,3,Write a C program to calculate the factorial of a number using a user-defined function.
+2,4,easy,4,3,Write a C program to calculate the area of a circle using a function that accepts the radius and returns the area.
+2,4,easy,4,3,Write a C program to display the multiplication table of a number using a function that accepts the number as an argument.
+2,4,easy,4,3,Write a C program to display your name and department using a function that does not accept arguments and does not return a value.
+2,4,easy,4,3,Write a C program to read two numbers inside a function and return their average to main().
+2,4,medium,4,3,Write a C program to check whether a given year is a leap year using a function that accepts the year and returns an appropriate result.
+2,4,easy,4,3,"Write a C program to calculate the simple interest using a function that accepts principal, rate and time as arguments and returns the interest."
+2,4,easy,4,3,Write a C program to find the largest of three numbers using a function with three arguments and a return value.
+2,4,easy,4,3,Write a C program to convert temperature from Celsius to Fahrenheit using a user-defined function.
+2,4,easy,4,3,Write a C program to calculate the sum of the first n natural numbers using a function that accepts n as an argument.
+2,4,easy,4,3,Write a C program to calculate the square root of a number using the sqrt() library function.
+2,4,easy,4,3,Write a C program to calculate x raised to the power y using the pow() library function.
+2,4,easy,4,3,Write a C program to find the absolute value of an integer using the abs() library function.
+2,4,hard,4,3,Write a C program to check whether a number is prime using a user-defined function.
+2,4,medium,4,3,Write a C program to reverse a given number using a user-defined function.
+2,4,medium,4,3,Write a C program to check whether a number is a palindrome using a function.
+2,4,medium,4,3,Write a C program to find the sum of digits of a number using a user-defined function.
+2,4,hard,4,3,Write a C program to generate the Fibonacci series up to n terms using a function.
+2,4,easy,4,3,Write a C program to find the length of a string using the strlen() function.
+2,4,easy,4,3,Write a C program to copy one string into another using the strcpy() function.
+2,4,easy,4,3,Write a C program to concatenate two strings using the strcat() function.
+2,4,easy,4,3,Write a C program to compare two strings using the strcmp() function and display whether they are equal.
+2,4,medium,4,3,Write a C program to accept a string and count the number of vowels in it using a user-defined function.
+2,4,hard,4,3,Write a C program to check whether a given string is a palindrome using a user-defined function.
+2,4,medium,4,3,Write a C program to convert all lowercase letters in a string to uppercase using a user-defined function.
+2,4,easy,4,3,Write a C program to demonstrate the use of a local variable inside a function.
+2,4,medium,4,3,Write a C program to demonstrate the use of a global variable accessed by two user-defined functions.
+2,4,medium,4,3,Write a C program to demonstrate the difference between a local variable and a global variable having the same name.
+2,4,medium,4,3,Write a C program to demonstrate the use of a static local variable that retains its value between function calls.
+2,4,hard,4,6,"Write a C program to create separate functions to input, calculate and display the total and average of three subject marks."
+2,4,hard,4,6,"Write a menu-driven C program to perform addition, subtraction, multiplication and division using separate user-defined functions."
+2,4,easy,4,3,Write a C program to calculate the area and perimeter of a rectangle using two separate user-defined functions.

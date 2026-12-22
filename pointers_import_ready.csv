@@ -1,0 +1,156 @@
+Unit,Marks,Difficulty,CO,Bloom Level,Question Text
+1,1,easy,5,1,"A pointer is a variable that stores
+(a) a value of any type  (b) the address of another variable  (c) the name of a function only  (d) a constant value"
+1,1,easy,5,1,"Which operator gives the address of a variable?
+(a) *  (b) ->  (c) &  (d) %"
+1,1,easy,5,1,"Which operator is used to dereference a pointer?
+(a) *  (b) &  (c) .  (d) #"
+1,1,easy,5,1,"Which is a valid declaration of an integer pointer?
+(a) int &p;  (b) int p*;  (c) int *p;  (d) pointer int p;"
+1,1,medium,5,2,"In int *p, q; the type of q is
+(a) int *  (b) int  (c) int **  (d) void *"
+1,1,easy,5,1,"A pointer that is assigned NULL
+(a) points to address of main  (b) does not point to any object  (c) holds a garbage address  (d) cannot be reassigned"
+1,1,easy,5,1,"Which pointer can hold the address of any data type without a cast?
+(a) int *  (b) char *  (c) void *  (d) float *"
+1,1,easy,5,1,"An uninitialized local pointer is called a
+(a) null pointer  (b) wild pointer  (c) void pointer  (d) constant pointer"
+1,1,medium,5,3,"If int *p holds address 1000, then p + 1 is
+(a) 1001  (b) 1002  (c) 1004  (d) 1008"
+1,1,easy,5,1,"Which operation is NOT allowed on two pointers?
+(a) Subtraction  (b) Comparison  (c) Addition  (d) Assignment"
+1,1,medium,5,3,"If p and q point to a[1] and a[4], then q - p equals
+(a) 3  (b) 12  (c) 4  (d) 5"
+1,1,easy,5,1,"The declaration int **pp; means pp is a
+(a) pointer to int  (b) pointer to a pointer to int  (c) array of pointers  (d) product of two pointers"
+1,1,hard,5,3,"If int x = 5, *p = &x, **q = &p; then **q gives
+(a) address of x  (b) address of p  (c) 5  (d) garbage value"
+1,1,medium,5,2,"For int a[5]; the expression a[i] is equivalent to
+(a) *(a + i)  (b) *a + i  (c) &a + i  (d) a + i"
+1,1,medium,5,2,"In most expressions, an array name is converted to
+(a) the value of the first element  (b) the address of the first element  (c) the size of the array  (d) a null pointer"
+1,1,medium,5,2,"Which declares an array of 5 integer pointers?
+(a) int (*p)[5];  (b) int *p[5];  (c) int p*[5];  (d) int (p*)[5];"
+1,1,easy,5,1,"In call by value, the function receives
+(a) a copy of the argument  (b) the original variable  (c) the variable name  (d) the array index"
+1,1,medium,5,2,"To change a caller's variable inside a function, we pass
+(a) its value  (b) its address  (c) its data type  (d) its size"
+1,1,medium,5,3,"Which call correctly matches void f(int *p) for int x?
+(a) f(x);  (b) f(*x);  (c) f(&x);  (d) f(int x);"
+1,1,hard,5,3,"What is printed by: int a[]={10,20,30}; int *p=a; printf(""%d"", *++p);
+(a) 10  (b) 11  (c) 20  (d) 30"
+1,1,easy,5,1,The ______ operator is also called the indirection operator.
+1,1,easy,5,1,The format specifier used to print an address is ______.
+1,1,easy,5,1,A pointer that points to no valid object can be set to ______.
+1,1,easy,5,1,int *p; declares p as a pointer to ______.
+1,1,medium,5,2,Incrementing a char pointer increases the address by ______ byte.
+1,1,easy,5,1,A pointer that stores the address of another pointer is called a ______.
+1,1,medium,5,2,*(a + 2) is equivalent to a[______].
+1,1,medium,5,2,Subtracting two pointers to the same array gives the number of ______ between them.
+1,1,easy,5,1,"In call by ______, changes to formal parameters do not affect actual parameters."
+1,1,easy,5,1,C simulates call by reference by passing ______.
+1,1,easy,5,1,A pointer to a freed or destroyed object is called a ______ pointer.
+1,1,medium,5,3,If int x = 8; int *p = &x; then *p + 2 evaluates to ______.
+1,1,easy,5,1,True or False: A pointer variable can store the address of a variable.
+1,1,medium,5,2,True or False: The size of a pointer always equals the size of the data type it points to.
+1,1,easy,5,1,True or False: Two pointers can be added together.
+1,1,medium,5,2,True or False: An integer can be added to a pointer that points into an array.
+1,1,medium,5,2,True or False: An array name can be assigned a new address.
+1,1,medium,5,2,True or False: A void pointer can be dereferenced directly without type casting.
+1,1,easy,5,1,True or False: C passes all function arguments by value.
+1,1,medium,5,2,True or False: &*p and p give the same address when p points to a valid object.
+1,1,medium,5,2,True or False: A pointer to pointer needs two dereferences to reach the final value.
+1,1,medium,5,2,True or False: Passing an array to a function copies the entire array.
+1,1,easy,5,1,Define: Pointer
+1,1,easy,5,1,Define: Address-of operator
+1,1,easy,5,1,Define: Dereferencing
+1,1,easy,5,1,Define: NULL pointer
+1,1,easy,5,1,Define: Wild pointer
+1,1,easy,5,1,Define: Dangling pointer
+1,1,easy,5,1,Define: Pointer to pointer
+1,1,easy,5,1,Define: Call by reference
+1,1,medium,5,4,"Find the error:
+int x = 10;
+int *p;
+p = x;"
+1,1,medium,5,4,"Find the error:
+float f = 2.5;
+int *p = &f;"
+1,1,medium,5,4,"Find the error:
+int *p;
+*p = 50;"
+1,1,hard,5,4,"Find the error:
+int a[5], b[5];
+a = b;"
+1,1,hard,5,4,"Find the error:
+int x = 5, *p = &x;
+int *q = &p;"
+1,1,medium,5,4,"Correct the code so that it prints 20:
+int x = 20;
+int *p = &x;
+printf(""%d"", p);"
+1,1,hard,5,4,"Correct the code so that the values are swapped:
+void swap(int a, int b) {
+    int t = a; a = b; b = t;
+}
+/* call */ swap(x, y);"
+1,1,medium,5,4,"Correct the input statement:
+int n, *p = &n;
+scanf(""%d"", &p);"
+1,1,medium,5,4,"Correct the loop so that all elements are printed once:
+int a[3] = {1,2,3}, *p = a, i;
+for (i = 0; i <= 3; i++)
+    printf(""%d "", *(p + i));"
+1,1,hard,5,4,"Correct the code so that x becomes 100:
+int x = 10, *p = &x, **q = &p;
+*q = 100;"
+1,4,medium,5,2,What is a pointer? Explain its need and any four advantages in C.
+1,4,medium,5,2,Explain the declaration and initialization of pointers with syntax and examples.
+1,4,medium,5,2,Explain the & and * operators with a suitable program and memory diagram.
+1,4,medium,5,4,"Differentiate between NULL, void, wild and dangling pointers."
+1,4,hard,5,2,Explain pointer increment and decrement. How does the data type affect the resulting address?
+1,4,hard,5,5,Which arithmetic and relational operations are valid and invalid on pointers? Give examples.
+1,4,hard,5,2,"Explain pointer to pointer with a declaration, diagram and example."
+1,4,medium,5,2,Explain the relationship between pointers and one-dimensional arrays.
+1,4,medium,5,4,Differentiate between an array name and a pointer variable.
+1,4,hard,5,2,Explain how the elements of a two-dimensional array are accessed using pointers.
+1,4,medium,5,4,Differentiate between an array of pointers and a pointer to an array.
+1,4,hard,5,5,Explain call by value with an example. Why does swapping fail with this method?
+1,4,medium,5,2,Explain call by reference using pointers with a swapping example.
+1,4,medium,5,4,Compare call by value and call by reference on any four points.
+1,4,hard,5,2,How are arrays passed to functions? Explain with an example.
+1,4,easy,5,3,"Write a C program using pointers to display the value and address of int, float and char variables."
+1,4,easy,5,3,Write a C program using pointers to add two numbers.
+1,4,easy,5,3,Write a C program using pointers to find the area and circumference of a circle.
+1,4,easy,5,3,Write a C program using pointers to find the largest of three numbers.
+1,4,easy,5,3,Write a C program using pointers to display the sizes of pointers of different data types and of the values they point to.
+1,4,medium,5,3,"Write a C program using pointers to demonstrate increment and decrement on int, char and double pointers and print the addresses."
+1,4,medium,5,3,Write a C program using pointers to print the elements of an array by incrementing a pointer.
+1,4,medium,5,3,Write a C program using pointers to print an array in reverse order by decrementing a pointer.
+1,4,medium,5,3,Write a C program using pointers to find the number of elements between two positions using pointer subtraction.
+1,4,medium,5,3,Write a C program using pointers to find the length of a string without using strlen().
+1,4,medium,5,3,Write a C program using pointers to access and display a variable using a single and a double pointer.
+1,4,medium,5,3,Write a C program using pointers to modify the value of a variable through a pointer to pointer.
+1,4,hard,5,6,Write a function that uses a double pointer to make the caller's pointer point to the larger of two variables.
+1,4,hard,5,3,Write a C program using pointers to print a list of names using an array of pointers and a pointer to pointer.
+1,4,easy,5,3,Write a C program using pointers to read and display array elements.
+1,4,easy,5,3,Write a C program using pointers to find the sum and average of array elements.
+1,4,easy,5,3,Write a C program using pointers to find the largest and smallest elements of an array.
+1,4,medium,5,3,Write a C program using pointers to search for an element in an array.
+1,4,easy,5,3,Write a C program using pointers to count even and odd numbers in an array.
+1,4,easy,5,3,Write a C program using pointers to copy one array into another.
+1,4,medium,5,3,Write a C program using pointers to reverse an array in place.
+1,4,hard,5,3,Write a C program using pointers to sort an array in ascending order.
+1,4,hard,5,6,Write a C program using pointers to add two 3 × 3 matrices.
+1,4,hard,5,6,Write a C program using pointers to copy and concatenate two strings without library functions.
+1,4,hard,5,3,Write a C program using pointers to check whether a string is a palindrome.
+1,4,medium,5,3,Write a C program using pointers to count vowels and consonants in a string.
+1,4,easy,5,3,Write a C program to show that call by value does not change the actual arguments.
+1,4,easy,5,3,Write a C program to swap two numbers using call by reference.
+1,4,hard,5,3,Write a C program to swap three numbers cyclically using a function.
+1,4,medium,5,3,"Write a C program to find the square and cube of a number, returning both through pointer parameters."
+1,4,medium,5,3,Write a C program to find the quotient and remainder using a single function.
+1,4,medium,5,3,"Write a C program to find the factorial of a number, storing the result through a pointer."
+1,4,medium,5,3,Write a C program to increase an employee's salary by 10% using call by reference.
+1,4,hard,5,6,Write a C program to find the minimum and maximum of an array using one function.
+1,4,hard,5,6,Write a C program to calculate the total and percentage of five subjects using a function with pointer parameters.
