@@ -94,17 +94,18 @@ function buildPaperHtml(paper, groups, images = {}) {
     <table style="width:100%;margin-top:8px;">
       <tr><td>Course Name: ${esc(paper.subjects?.name)}</td>
           <td style="text-align:right;">Course Code: ${esc(paper.subjects?.code)}</td></tr>
-      <tr><td>Time: ${esc(HEADER.time)}</td>
+      <tr><td>Time: ${paper.total_marks === 60 ? '1.5 hrs' : esc(HEADER.time)}</td>
           <td style="text-align:right;">Max. Marks: ${paper.total_marks}</td></tr>
     </table>
-    <div style="margin:6px 0;"><b>Instructions to Candidate</b>${instr}</div>
-    <table style="width:100%;border-collapse:collapse;margin-top:6px;table-layout:fixed;">
+    <div style="border-bottom:1px solid #000;width:100%;margin:6px 0 10px;"></div>
+    <div style="margin:6px 0;"><b>Instructions to Candidates:</b>${instr}</div>
+    <table style="width:100%;border-collapse:separate;border-spacing:0;margin-top:6px;table-layout:fixed;">
       <thead><tr>
-        <th style="${hRule}padding:2px 4px;text-align:left;width:8%;">Q. No</th>
-        <th style="${hRule}padding:2px 4px;text-align:left;width:67%;">Question</th>
-        <th style="${hRule}padding:2px 4px;width:9%;">Marks</th>
-        <th style="${hRule}padding:2px 4px;width:8%;">BTL</th>
-        <th style="${hRule}padding:2px 4px;width:8%;">CO</th>
+        <th style="${hRule}padding:6px 6px;text-align:left;width:8%;line-height:1.4;vertical-align:middle;">Q. No</th>
+        <th style="${hRule}padding:6px 6px;text-align:left;width:67%;line-height:1.4;vertical-align:middle;">Question</th>
+        <th style="${hRule}padding:6px 6px;width:9%;line-height:1.4;vertical-align:middle;text-align:center;">Marks</th>
+        <th style="${hRule}padding:6px 6px;width:8%;line-height:1.4;vertical-align:middle;text-align:center;">BTL</th>
+        <th style="${hRule}padding:6px 6px;width:8%;line-height:1.4;vertical-align:middle;text-align:center;">CO</th>
       </tr></thead>
       <tbody>${rows}</tbody>
     </table>
